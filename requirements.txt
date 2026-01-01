@@ -1,0 +1,6 @@
+numpy
+airsim
+gymnasium[box2d]
+torch
+fastapi
+uvicorn
